@@ -1,0 +1,13 @@
+# 忽略大型多媒體與日誌資料夾，防止 AI 背景掃描消耗流量
+log/
+cache/
+separated/
+downloads/
+models/
+.venv/
+__pycache__/
+*.mp4
+*.wav
+*.mp3
+*.jpg
+*.pb
